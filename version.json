@@ -1,24 +1,24 @@
 {
     "version": "2.0.1",
     "build_date": "2026-12-29",
-    "changelog": "2.0.1\n- 修复自动更新失败：补齐旧版更新器等待的 _gb_update_ready 握手，避免新版本启动后又被回滚\n- 修复新版重启被单实例锁拦下：重启改为等旧进程退出后再启动新进程\n- 设置页最上方新增主题切换：白色主题 / 黑色主题按钮，立即生效并记住选择",
-    "notes": "2.0.1\n- 修复自动更新失败：补齐旧版更新器等待的 _gb_update_ready 握手，避免新版本启动后又被回滚\n- 修复新版重启被单实例锁拦下：重启改为等旧进程退出后再启动新进程\n- 设置页最上方新增主题切换：白色主题 / 黑色主题按钮，立即生效并记住选择",
+    "changelog": "2.0.1\n- 修复自动更新失败：补齐旧版更新器等待的 _gb_update_ready 握手，避免新版本启动后又被回滚\n- 修复新版重启被单实例锁拦下：重启改为等旧进程退出后再启动新进程\n- 设置页最上方新增主题切换：白色主题 / 黑色主题按钮，立即生效并记住选择\n- 更新完成后自动清理托盘里的旧版进程，避免新旧两个实例同时运行",
+    "notes": "2.0.1\n- 修复自动更新失败：补齐旧版更新器等待的 _gb_update_ready 握手，避免新版本启动后又被回滚\n- 修复新版重启被单实例锁拦下：重启改为等旧进程退出后再启动新进程\n- 设置页最上方新增主题切换：白色主题 / 黑色主题按钮，立即生效并记住选择\n- 更新完成后自动清理托盘里的旧版进程，避免新旧两个实例同时运行",
     "download_url": "https://github.com/baihuazidongd/gamebox/releases/download/v2.0.1/GameBox-2.0.1.exe",
     "url": "https://github.com/baihuazidongd/gamebox/releases/download/v2.0.1/GameBox-2.0.1.exe",
-    "size": 19481600,
-    "sha256": "50fcb2ac41e20a1c2f34cc0ff5a9cf84495762a2ed3eba1b07aa7b212c0321e6",
+    "size": 19480576,
+    "sha256": "306b6ea7cc3418068d81c08116358074f0482364c38e3c7724af2aa4dac345fa",
     "packages": {
         "exe": {
             "url": "https://github.com/baihuazidongd/gamebox/releases/download/v2.0.1/GameBox-2.0.1.exe",
-            "size": 19481600,
-            "sha256": "50fcb2ac41e20a1c2f34cc0ff5a9cf84495762a2ed3eba1b07aa7b212c0321e6"
+            "size": 19480576,
+            "sha256": "306b6ea7cc3418068d81c08116358074f0482364c38e3c7724af2aa4dac345fa"
         }
     },
     "binary": {
         "x64": {
             "url": "https://github.com/baihuazidongd/gamebox/releases/download/v2.0.1/GameBox-2.0.1.exe",
-            "sha256": "50fcb2ac41e20a1c2f34cc0ff5a9cf84495762a2ed3eba1b07aa7b212c0321e6",
-            "size": 19481600,
+            "sha256": "306b6ea7cc3418068d81c08116358074f0482364c38e3c7724af2aa4dac345fa",
+            "size": 19480576,
             "type": "exe",
             "mirrors": [
                 "https://yxhz.haqizong.top/downloads/GameBox-2.0.1.exe"
