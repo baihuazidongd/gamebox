@@ -5,20 +5,20 @@
     "notes": "2.0.1\n- 修复自动更新失败：补齐旧版更新器等待的 _gb_update_ready 握手，避免新版本启动后又被回滚\n- 修复新版重启被单实例锁拦下：重启改为等旧进程退出后再启动新进程\n- 设置页最上方新增主题切换：白色主题 / 黑色主题按钮，立即生效并记住选择",
     "download_url": "https://github.com/baihuazidongd/gamebox/releases/download/v2.0.1/GameBox-2.0.1.exe",
     "url": "https://github.com/baihuazidongd/gamebox/releases/download/v2.0.1/GameBox-2.0.1.exe",
-    "size": 19481088,
-    "sha256": "0f6e448e4e1458dac476ae53a661c3df5fd9d28f51c9dd4760ea8dc9b29dea64",
+    "size": 19481600,
+    "sha256": "50fcb2ac41e20a1c2f34cc0ff5a9cf84495762a2ed3eba1b07aa7b212c0321e6",
     "packages": {
         "exe": {
             "url": "https://github.com/baihuazidongd/gamebox/releases/download/v2.0.1/GameBox-2.0.1.exe",
-            "size": 19481088,
-            "sha256": "0f6e448e4e1458dac476ae53a661c3df5fd9d28f51c9dd4760ea8dc9b29dea64"
+            "size": 19481600,
+            "sha256": "50fcb2ac41e20a1c2f34cc0ff5a9cf84495762a2ed3eba1b07aa7b212c0321e6"
         }
     },
     "binary": {
         "x64": {
             "url": "https://github.com/baihuazidongd/gamebox/releases/download/v2.0.1/GameBox-2.0.1.exe",
-            "sha256": "0f6e448e4e1458dac476ae53a661c3df5fd9d28f51c9dd4760ea8dc9b29dea64",
-            "size": 19481088,
+            "sha256": "50fcb2ac41e20a1c2f34cc0ff5a9cf84495762a2ed3eba1b07aa7b212c0321e6",
+            "size": 19481600,
             "type": "exe",
             "mirrors": [
                 "https://yxhz.haqizong.top/downloads/GameBox-2.0.1.exe"
