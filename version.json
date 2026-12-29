@@ -1,31 +1,31 @@
 {
-    "version": "2.0.1",
+    "version": "2.0.2",
     "build_date": "2026-12-29",
-    "changelog": "2.0.1\n- 修复自动更新失败：补齐旧版更新器等待的 _gb_update_ready 握手，避免新版本启动后又被回滚\n- 修复新版重启被单实例锁拦下：重启改为等旧进程退出后再启动新进程\n- 设置页最上方新增主题切换：白色主题 / 黑色主题按钮，立即生效并记住选择\n- 更新完成后自动清理托盘里的旧版进程，避免新旧两个实例同时运行",
-    "notes": "2.0.1\n- 修复自动更新失败：补齐旧版更新器等待的 _gb_update_ready 握手，避免新版本启动后又被回滚\n- 修复新版重启被单实例锁拦下：重启改为等旧进程退出后再启动新进程\n- 设置页最上方新增主题切换：白色主题 / 黑色主题按钮，立即生效并记住选择\n- 更新完成后自动清理托盘里的旧版进程，避免新旧两个实例同时运行",
-    "download_url": "https://github.com/baihuazidongd/gamebox/releases/download/v2.0.1/GameBox-2.0.1.exe",
-    "url": "https://github.com/baihuazidongd/gamebox/releases/download/v2.0.1/GameBox-2.0.1.exe",
-    "size": 19480576,
-    "sha256": "306b6ea7cc3418068d81c08116358074f0482364c38e3c7724af2aa4dac345fa",
+    "changelog": "2.0.2\n- 网盘下载显示实时百分比和速度，右下角通知可点开下载详情\n- 修复断点续传偶发退回 0%；网盘登录页不再误建「下载中」任务\n- 下载器默认 32 路并发 + 3MB 分块，大文件实测平均约 63MB/s\n- 游戏库删除显示真实进度并可取消；修复手动/网盘入库封面丢失\n- 收藏同步改直连，系统代理环境下也能正常同步\n- 商店多站搜索显示封面、来源结果数和站内「查看」入口\n- 榜单详情为快萌、GalgameBox 等站点补齐游戏介绍\n- 全站像素字体与按钮排版统一，应用图标更新；移除短剧支持",
+    "notes": "2.0.2\n- 网盘下载显示实时百分比和速度，右下角通知可点开下载详情\n- 修复断点续传偶发退回 0%；网盘登录页不再误建「下载中」任务\n- 下载器默认 32 路并发 + 3MB 分块，大文件实测平均约 63MB/s\n- 游戏库删除显示真实进度并可取消；修复手动/网盘入库封面丢失\n- 收藏同步改直连，系统代理环境下也能正常同步\n- 商店多站搜索显示封面、来源结果数和站内「查看」入口\n- 榜单详情为快萌、GalgameBox 等站点补齐游戏介绍\n- 全站像素字体与按钮排版统一，应用图标更新；移除短剧支持",
+    "download_url": "https://github.com/baihuazidongd/gamebox/releases/download/v2.0.2/GameBox-2.0.2.exe",
+    "url": "https://github.com/baihuazidongd/gamebox/releases/download/v2.0.2/GameBox-2.0.2.exe",
+    "size": 24194048,
+    "sha256": "f0fabb32824c9fe23e1af42a05d8b854f4644408ec19c6defd51b92c6d96ba65",
     "packages": {
         "exe": {
-            "url": "https://github.com/baihuazidongd/gamebox/releases/download/v2.0.1/GameBox-2.0.1.exe",
-            "size": 19480576,
-            "sha256": "306b6ea7cc3418068d81c08116358074f0482364c38e3c7724af2aa4dac345fa"
+            "url": "https://github.com/baihuazidongd/gamebox/releases/download/v2.0.2/GameBox-2.0.2.exe",
+            "size": 24194048,
+            "sha256": "f0fabb32824c9fe23e1af42a05d8b854f4644408ec19c6defd51b92c6d96ba65"
         }
     },
     "binary": {
         "x64": {
-            "url": "https://github.com/baihuazidongd/gamebox/releases/download/v2.0.1/GameBox-2.0.1.exe",
-            "sha256": "306b6ea7cc3418068d81c08116358074f0482364c38e3c7724af2aa4dac345fa",
-            "size": 19480576,
+            "url": "https://github.com/baihuazidongd/gamebox/releases/download/v2.0.2/GameBox-2.0.2.exe",
+            "sha256": "f0fabb32824c9fe23e1af42a05d8b854f4644408ec19c6defd51b92c6d96ba65",
+            "size": 24194048,
             "type": "exe",
             "mirrors": [
-                "https://yxhz.haqizong.top/downloads/GameBox-2.0.1.exe"
+                "https://yxhz.haqizong.top/downloads/GameBox-2.0.2.exe"
             ]
         }
     },
     "mirrors": [
-        "https://yxhz.haqizong.top/downloads/GameBox-2.0.1.exe"
+        "https://yxhz.haqizong.top/downloads/GameBox-2.0.2.exe"
     ]
 }
