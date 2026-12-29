@@ -1,31 +1,27 @@
 {
-    "version": "2.0.2",
-    "build_date": "2026-12-29",
-    "changelog": "2.0.2\n- 网盘下载显示实时百分比和速度，右下角通知可点开下载详情\n- 修复断点续传偶发退回 0%；网盘登录页不再误建「下载中」任务\n- 下载器默认 32 路并发 + 3MB 分块，大文件实测平均约 63MB/s\n- 游戏库删除显示真实进度并可取消；修复手动/网盘入库封面丢失\n- 收藏同步改直连，系统代理环境下也能正常同步\n- 商店多站搜索显示封面、来源结果数和站内「查看」入口\n- 榜单详情为快萌、GalgameBox 等站点补齐游戏介绍\n- 全站像素字体与按钮排版统一，应用图标更新；移除短剧支持",
-    "notes": "2.0.2\n- 网盘下载显示实时百分比和速度，右下角通知可点开下载详情\n- 修复断点续传偶发退回 0%；网盘登录页不再误建「下载中」任务\n- 下载器默认 32 路并发 + 3MB 分块，大文件实测平均约 63MB/s\n- 游戏库删除显示真实进度并可取消；修复手动/网盘入库封面丢失\n- 收藏同步改直连，系统代理环境下也能正常同步\n- 商店多站搜索显示封面、来源结果数和站内「查看」入口\n- 榜单详情为快萌、GalgameBox 等站点补齐游戏介绍\n- 全站像素字体与按钮排版统一，应用图标更新；移除短剧支持",
-    "download_url": "https://github.com/baihuazidongd/gamebox/releases/download/v2.0.2/GameBox-2.0.2.exe",
-    "url": "https://github.com/baihuazidongd/gamebox/releases/download/v2.0.2/GameBox-2.0.2.exe",
-    "size": 24194048,
-    "sha256": "f0fabb32824c9fe23e1af42a05d8b854f4644408ec19c6defd51b92c6d96ba65",
+    "version": "2.0.3",
+    "build_date": "2026-12-30",
+    "changelog": "2.0.3\n- 下载完成以「真正入库」为准：任务卡明确显示「已入库：游戏名」或失败原因，不再「下完什么都不显示」\n- 解压遇临时错误自动重试；分卷没下全自动重新下载缺失部分\n- 任务详情新增「重试下载」，一键重新下载失败的资源\n- CG 鉴赏墙改为自适应网格排版；剧情观看页重排、去掉无用按钮\n- 资源商店新增云盘登录状态灯（绿=已登录 / 红=未登录，点击可登录）\n- 侧栏新增黑白主题快捷滑块；COS 专区显示上次刷新时间\n- 修复游戏库「更多」菜单被裁切、启动游戏按钮文字溢出等问题",
+    "notes": "2.0.3\n- 下载完成以「真正入库」为准：任务卡明确显示「已入库：游戏名」或失败原因，不再「下完什么都不显示」\n- 解压遇临时错误自动重试；分卷没下全自动重新下载缺失部分\n- 任务详情新增「重试下载」，一键重新下载失败的资源\n- CG 鉴赏墙改为自适应网格排版；剧情观看页重排、去掉无用按钮\n- 资源商店新增云盘登录状态灯（绿=已登录 / 红=未登录，点击可登录）\n- 侧栏新增黑白主题快捷滑块；COS 专区显示上次刷新时间\n- 修复游戏库「更多」菜单被裁切、启动游戏按钮文字溢出等问题",
+    "download_url": "https://github.com/baihuazidongd/gamebox/releases/download/v2.0.3/GameBox-2.0.3.exe",
+    "url": "https://github.com/baihuazidongd/gamebox/releases/download/v2.0.3/GameBox-2.0.3.exe",
+    "size": 24337408,
+    "sha256": "621e8da62d5c8b3f5e84c9d231be133b5af7af692467b3ab9541ac94b6d0922f",
     "packages": {
         "exe": {
-            "url": "https://github.com/baihuazidongd/gamebox/releases/download/v2.0.2/GameBox-2.0.2.exe",
-            "size": 24194048,
-            "sha256": "f0fabb32824c9fe23e1af42a05d8b854f4644408ec19c6defd51b92c6d96ba65"
+            "url": "https://github.com/baihuazidongd/gamebox/releases/download/v2.0.3/GameBox-2.0.3.exe",
+            "size": 24337408,
+            "sha256": "621e8da62d5c8b3f5e84c9d231be133b5af7af692467b3ab9541ac94b6d0922f"
         }
     },
     "binary": {
         "x64": {
-            "url": "https://github.com/baihuazidongd/gamebox/releases/download/v2.0.2/GameBox-2.0.2.exe",
-            "sha256": "f0fabb32824c9fe23e1af42a05d8b854f4644408ec19c6defd51b92c6d96ba65",
-            "size": 24194048,
+            "url": "https://github.com/baihuazidongd/gamebox/releases/download/v2.0.3/GameBox-2.0.3.exe",
+            "sha256": "621e8da62d5c8b3f5e84c9d231be133b5af7af692467b3ab9541ac94b6d0922f",
+            "size": 24337408,
             "type": "exe",
-            "mirrors": [
-                "https://yxhz.haqizong.top/downloads/GameBox-2.0.2.exe"
-            ]
+            "mirrors": []
         }
     },
-    "mirrors": [
-        "https://yxhz.haqizong.top/downloads/GameBox-2.0.2.exe"
-    ]
+    "mirrors": []
 }
